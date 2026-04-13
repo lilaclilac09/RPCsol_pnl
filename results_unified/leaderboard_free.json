@@ -1,0 +1,167 @@
+{
+  "generatedAt": "2026-04-13T08:22:04.925Z",
+  "repeatsPerCandidate": 1,
+  "capability": {
+    "checkedAt": "2026-04-13T08:20:57.850Z",
+    "endpointReachable": true,
+    "paidCapable": false,
+    "batchAllowed": false,
+    "mode": "free-tier",
+    "details": {
+      "getVersion": {
+        "ok": true,
+        "status": 200,
+        "message": "{\"jsonrpc\":\"2.0\",\"result\":{\"feature-set\":534737035,\"solana-core\":\"3.1.13\"},\"id\":1}\n"
+      },
+      "getTransactionsForAddress": {
+        "ok": false,
+        "status": 403,
+        "message": "This feature is only available for paid plans. Please upgrade if you would like to gain access."
+      },
+      "batchRequests": {
+        "ok": false,
+        "status": 403,
+        "message": "Batch requests are only available for paid plans. Please upgrade if you would like to gain access"
+      }
+    }
+  },
+  "leaderboard": [
+    {
+      "rank": 1,
+      "id": "v15-free",
+      "label": "V15 Free-tier Adaptive",
+      "repeats": 1,
+      "meanScore": 0.0043,
+      "stdScore": 0,
+      "p50Score": 0.0043,
+      "p90Score": 0.0043,
+      "meanAvgMs": 7762.8,
+      "p90AvgMs": 7762.8,
+      "meanRpc": 144,
+      "meanCompleteness": 0.6667,
+      "minScore": 0.0043,
+      "maxScore": 0.0043,
+      "minAvgMs": 7762.8,
+      "maxAvgMs": 7762.8,
+      "strategy": {
+        "sigPageSize": 1000,
+        "maxSigPages": 6,
+        "txTarget": 82,
+        "walletBudgets": {
+          "sparse": 8,
+          "medium": 42,
+          "dense": 82
+        },
+        "phase1Coverage": 36,
+        "maxConcurrency": 14,
+        "minRequestIntervalMs": 93,
+        "skipZeroDelta": false
+      }
+    }
+  ],
+  "details": [
+    {
+      "id": "v15-free",
+      "label": "V15 Free-tier Adaptive",
+      "strategy": {
+        "sigPageSize": 1000,
+        "maxSigPages": 6,
+        "txTarget": 82,
+        "walletBudgets": {
+          "sparse": 8,
+          "medium": 42,
+          "dense": 82
+        },
+        "phase1Coverage": 36,
+        "maxConcurrency": 14,
+        "minRequestIntervalMs": 93,
+        "skipZeroDelta": false
+      },
+      "summary": {
+        "repeats": 1,
+        "meanScore": 0.0043,
+        "stdScore": 0,
+        "p50Score": 0.0043,
+        "p90Score": 0.0043,
+        "meanAvgMs": 7762.8,
+        "p90AvgMs": 7762.8,
+        "meanRpc": 144,
+        "meanCompleteness": 0.6667,
+        "minScore": 0.0043,
+        "maxScore": 0.0043,
+        "minAvgMs": 7762.8,
+        "maxAvgMs": 7762.8
+      },
+      "failureModes": [
+        "score<0.4 on 1/1 runs",
+        "incomplete runs detected",
+        "median score below 0.45 in current conditions"
+      ],
+      "candidateError": null,
+      "runs": [
+        {
+          "repeat": 1,
+          "aggregate": {
+            "avgLatencyMs": 7762.774096999999,
+            "maxWalletMs": 14652.953332999998,
+            "totalRpc": 144,
+            "openGapPenalty": 0,
+            "completeness": 0.6666666666666666,
+            "score": 0.004293997598901574,
+            "gate": 0.05
+          },
+          "wallets": [
+            {
+              "wallet": "54uJifihfpmTjCGperSxWaZmEHzGFpsaKKEiiGL1fmTs",
+              "type": "sparse",
+              "wallMs": 1313.322792,
+              "wallMsMin": 847.4567500000003,
+              "wallMsMax": 1689.5672919999997,
+              "wallMsAll": [
+                1313.322792,
+                847.4567500000003,
+                1689.5672919999997
+              ],
+              "rpcCalls": 5,
+              "sampleCount": 4,
+              "openGaps": 0,
+              "complete": true
+            },
+            {
+              "wallet": "54u5q7Wto6vgyhAgh8xN1AxgkuKo2mPFzohSNu8vwsTs",
+              "type": "medium",
+              "wallMs": 7322.046166,
+              "wallMsMin": 5261.688083,
+              "wallMsMax": 7548.296833,
+              "wallMsAll": [
+                5261.688083,
+                7548.296833,
+                7322.046166
+              ],
+              "rpcCalls": 44,
+              "sampleCount": 42,
+              "openGaps": 0,
+              "complete": true
+            },
+            {
+              "wallet": "59tGCiHiqPZTkA18SpKVxBrwRMsKRdRCS8HeFz9J1P8n",
+              "type": "dense",
+              "wallMs": 14652.953332999998,
+              "wallMsMin": 13051.906374999999,
+              "wallMsMax": 15382.871750000006,
+              "wallMsAll": [
+                14652.953332999998,
+                13051.906374999999,
+                15382.871750000006
+              ],
+              "rpcCalls": 95,
+              "sampleCount": 82,
+              "openGaps": 0,
+              "complete": false
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
